@@ -1,0 +1,6 @@
+{
+  "name": "Kuih Box Organizer",
+  "description": "A cozy, tactile Malaysian kuih gift-box packing puzzle game with drag-and-drop placement, flavor combos, and ASMR wooden sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
